@@ -1,0 +1,23 @@
+#include <bits/stdc++.h>
+using namespace std;
+int main(){
+    int n;
+    cin >>n;
+    vector<string> names(n);
+    for (int i = 0; i < n; i++) {
+        cin >> names[i];
+    }
+    //sort(names.begin(), names.end());
+    vector<string>::iterator it = unique(names.begin(), names.end());
+    names.erase(it, names.end());
+    cout << "All in all: " << names.size() << endl;
+    cout << "Students:" << endl;
+    
+    for (int i = names.size()-1; i >= 0; i--) {
+        cout << names[i] << endl;
+    }
+    
+    return 0;
+
+
+}
